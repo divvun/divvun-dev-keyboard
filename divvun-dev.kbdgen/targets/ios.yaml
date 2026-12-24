@@ -5,5 +5,5 @@ bundleName: Divvun Dev Keyboards
 sentryDsn: https://4fdff38efe204d27aea3991a6804e020@o157567.ingest.sentry.io/5274597
 aboutDir: ../aboutFiles
 version: "3.16"
-build: 312
+build: 313
 proofingChannel: dev
